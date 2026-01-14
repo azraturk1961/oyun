@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pink Paradigm | Azra Türk</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-over-screen" class="modal hidden">
+        <div class="modal-content">
+            <h2 id="modal-title">GAME OVER</h2>
+            <p>Final Score: <span id="final-score">0</span></p>
+            <button onclick="backToMenu()" class="menu-btn">Ana Menüye Dön</button>
+        </div>
+    </div>
+
+    <header>
+        <div class="logo">✦ PINK PARADIGM ✦</div>
+        <nav>
+            <button onclick="startSnake()">Snake Mode</button>
+            <button onclick="startRace()">Race Mode</button>
+            <button onclick="showMemoryConfig()">Memory Mode</button>
+        </nav>
+    </header>
+
+    <main id="game-area">
+        <div id="status-bar">
+            <span>SCORE: <span id="score">0</span></span>
+            <span>TIME: <span id="timer">0</span>s</span>
+        </div>
+
+        <div id="welcome-screen">
+            <h1>Ready to Play?</h1>
+            <p>Bir oyun seç ve rekorunu kır!</p>
+        </div>
+
+        <div id="memory-config" class="hidden">
+            <h3>Hafıza Oyunu Ayarları</h3>
+            <div class="config-row">
+                <label>Grid: 
+                    <select id="grid-size">
+                        <option value="2">2x2</option>
+                        <option value="4" selected>4x4</option>
+                    </select>
+                </label>
+                <label>Süre: 
+                    <select id="time-limit">
+                        <option value="30">30s</option>
+                        <option value="60">60s</option>
+                    </select>
+                </label>
+            </div>
+            <button class="play-btn" onclick="initMemory()">BAŞLAT</button>
+        </div>
+
+        <canvas id="gameCanvas" width="400" height="400" class="hidden"></canvas>
+        <div id="memory-grid" class="hidden"></div>
+    </main>
+
+    <footer>
+        <p>This game was designed by Azra Türk</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

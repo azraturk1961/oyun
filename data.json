@@ -1,0 +1,8 @@
+{
+  "siteName": "Pembe Oyun Portalı",
+  "themes": {
+    "primary": "#ffb6c1",
+    "secondary": "#ff69b4"
+  },
+  "games": ["Yılan", "Hafıza", "Araba Yarışı"]
+}
